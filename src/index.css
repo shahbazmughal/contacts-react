@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App background */
+:root { color-scheme: light; }
+
+body {
+  @apply text-slate-900;
+}
